@@ -1,0 +1,20 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tarkende Terzungwe Martins"
+		]
+	},
+	"gallery-loading-error": "Zayol ngu sha u duwen a foto ne.",
+	"gallery-loading-error-offline": "Mzough u sha ahumbe ngu ga.",
+	"gallery-loading-error-refresh": "Sôr kimbir",
+	"gallery-loading-still": "Ngu bughun her",
+	"gallery-unknown-author": "I fa or u nan er ga",
+	"gallery-attribution-learnmore": "Hen seer",
+	"preview-error-message": "Zayol ngu sha u tesen mnenge u hiihii ne",
+	"preview-console-error-message": "Mnenge u hiihii ngu ga sha ci u ityough ki takeda ki '$1' (Zwa: $2)",
+	"read-on-wiki": "Ôr sha Wikipedia",
+	"read-more": "Ôr ityough ki takeda ne cii sha Wikipedia",
+	"preview-disambiguation-message": "Iti i <strong>$1</strong> zua a atyough a takeda a hemban môm sha Wikipedia.",
+	"preview-offline-message": "Mzough u sha ahumbe ngu ga.",
+	"preview-offline-cta": "Sôr kar"
+}
